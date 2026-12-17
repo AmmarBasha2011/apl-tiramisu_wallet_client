@@ -1,0 +1,20 @@
+{
+  "name": "tiramisu_wallet_client",
+  "package": "tiramisu-wallet-client",
+  "version": "1.0.0",
+  "title": "مكتبة tiramisu_wallet_client للغة APL",
+  "description": "مكتبة tiramisu_wallet_client للغة APL. كلمات عربية للغة APL تلف حزمة tiramisu_wallet_client.",
+  "entry": "tiramisu_wallet_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tiramisu-wallet-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tiramisu_wallet_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tiramisu_wallet_client"
+}
